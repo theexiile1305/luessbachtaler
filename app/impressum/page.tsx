@@ -19,7 +19,7 @@ export default function ImpressumPage() {
         <div className="max-w-3xl mx-auto px-4 sm:px-6 lg:px-8 space-y-8 text-text-muted leading-relaxed">
           <section>
             <h2 className="font-serif font-bold text-primary-700 text-xl mb-3">
-              Angaben gemäß § 5 TMG
+              Angaben gemäß § 5 DDG
             </h2>
             <address className="not-italic">
               <strong className="text-text">
