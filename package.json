@@ -14,7 +14,7 @@
     "next": "16.5.3",
     "react": "19.3.1",
     "react-dom": "19.3.1",
-    "resend": "6.50.1"
+    "resend": "6.51.0"
   },
   "devDependencies": {
     "@eslint/eslintrc": "3.3.7",
